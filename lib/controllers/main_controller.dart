@@ -12,6 +12,5 @@ class MainController extends GetxController {
   void changeTheme() {
     isDark.value != isDark.value;
     Get.changeThemeMode(isDark.value ? ThemeMode.dark : ThemeMode.light);
-    update();
   }
 }

@@ -4,17 +4,17 @@ import 'package:weather_finder/constants/global.dart';
 
 class CustomThemes {
   static final lightTheme = ThemeData(
-    cardColor: Colors.white,
-    fontFamily: "poppins",
+    fontFamily: "poppin",
     scaffoldBackgroundColor: Colors.white,
     primaryColor: Vx.gray800,
+    cardColor: Colors.white,
     iconTheme: const IconThemeData(color: Vx.gray600),
   );
   static final darkTheme = ThemeData(
-    cardColor: Global.bgColor.withOpacity(0.6),
-    fontFamily: "poppins",
+    fontFamily: "poppin",
     scaffoldBackgroundColor: Global.bgColor,
     primaryColor: Colors.white,
+    cardColor: Global.bgColor.withOpacity(0.6),
     iconTheme: const IconThemeData(color: Colors.white),
   );
 }
